@@ -2,8 +2,38 @@
  "date": "2026-12-10",
  "batches": [
   {
+   "id": "2026-12-10-1800",
+   "time": "18:00",
+   "cards": [
+    {
+     "id": "Dgsta-IjeMQ",
+     "url": "https://www.threads.com/@riab0kon/post/Dgsta-IjeMQ",
+     "author": "riab0kon",
+     "summary": "Авторці потрібно вивчити розмовну польську на рівні B2 за 2 місяці, просить порадити репетиторів.",
+     "when": "08.12 20:02",
+     "comment": "Для розмовної щоденна практика вголос важливіша за граматику. Корисна фраза для уроків: „Czy możesz powiedzieć to wolniej?\" - «Чи можеш сказати повільніше?»"
+    },
+    {
+     "id": "DgvkUVUDJjp",
+     "url": "https://www.threads.com/@angelina.digital_/post/DgvkUVUDJjp",
+     "author": "angelina.digital_",
+     "summary": "Авторка питає українців у Польщі, на якій дрібниці вони зрозуміли, що асиміляція зайшла надто далеко.",
+     "when": "09.12 22:40",
+     "comment": "Коли в ліфті автоматично кажеш „dzień dobry\" навіть незнайомим 😄 А ще часто зривається „no to cześć\" замість «ну все, па»."
+    },
+    {
+     "id": "DgvWDjXjbRF",
+     "url": "https://www.threads.com/@lika_kovalenko_/post/DgvWDjXjbRF",
+     "author": "lika_kovalenko_",
+     "summary": "Авторка здивована сумою на польській митниці й завтра збирається дзвонити в Нову Пошту, щоб розібратися.",
+     "when": "09.12 20:36",
+     "comment": "Для дзвінка стануть у пригоді слова: cło - мито, opłata celna - митний збір, przesyłka - посилка. Можна спитати: „Za co jest ta opłata?\" - «За що ця оплата?»"
+    }
+   ]
+  },
+  {
    "id": "2026-12-10-0",
-   "time": "",
+   "time": "ручна",
    "cards": [
     {
      "id": "DgxXyraiA4R",
