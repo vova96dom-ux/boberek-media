@@ -2,6 +2,28 @@
  "date": "2026-12-19",
  "batches": [
   {
+   "id": "2026-12-19-2100",
+   "time": "21:00",
+   "cards": [
+    {
+     "id": "DhIxi-kCPop",
+     "url": "https://www.threads.com/@cosmetolog_vynnyk/post/DhIxi-kCPop",
+     "author": "cosmetolog_vynnyk",
+     "summary": "Польська електричка до Хелма запізнюється майже на годину, і автор питає Укрзалізницю, чи почекає потяг Хелм - Київ, бо в ньому їдуть студенти додому на свята.",
+     "when": "19.12 17:37",
+     "comment": "година запізнення і пересадка в Хелмі, у студентів зараз нерви"
+    },
+    {
+     "id": "DhIfg6miNbw",
+     "url": "https://www.threads.com/@polski_w_domu/post/DhIfg6miNbw",
+     "author": "polski_w_domu",
+     "summary": "Автор питає, що б ви написали на екзамені B1 з польської.",
+     "when": "19.12 15:00",
+     "comment": "напишу, що люблю spacer по parku. на нього слів вистачає, на решту ні"
+    }
+   ]
+  },
+  {
    "id": "2026-12-19-1800",
    "time": "18:00",
    "cards": [
