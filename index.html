@@ -59,7 +59,7 @@ function copySync(text){
   if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).catch(function(){})}
   return ok||!!navigator.clipboard;
 }
-var TABS=[{k:"boberek",n:"Boberek",f:"cards.json"},{k:"sivi",n:"Сіві",f:"cards-sivi.json"},{k:"bank",n:"Банківський",f:"cards-bank.json"},{k:"finansist",n:"Фінансист",f:"cards-finansist.json"}];
+var TABS=[{k:"boberek",n:"Boberek",f:"cards.json"},{k:"sivi",n:"Сіві",f:"cards-sivi.json"},{k:"getprofi",n:"GetProfi",f:"cards-getprofi.json"},{k:"bank",n:"Банківський",f:"cards-bank.json"},{k:"finansist",n:"Фінансист",f:"cards-finansist.json"},{k:"numizmat",n:"Нумізмат",f:"cards-numizmat.json"},{k:"nakodyv",n:"Накодив",f:"cards-nakodyv.json"}];
 var DATA={}, CUR="boberek";
 function setDone(id,card,v){
   var m=card.querySelector(".mark");
