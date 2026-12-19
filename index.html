@@ -29,11 +29,19 @@ h1{font-size:22px;margin:4px 2px 2px}
 .toast.show{opacity:1}
 .bh{font-size:14px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin:18px 4px 10px}
 .empty{color:var(--muted);text-align:center;padding:40px 0}
+.tabs{position:sticky;top:0;z-index:5;display:flex;gap:6px;overflow-x:auto;background:var(--bg);padding:8px 0 10px;margin:0 -2px 8px}
+.tab{flex:1 0 auto;min-height:54px;padding:0 14px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 16px/1.2 inherit;cursor:pointer}
+.tab.on{background:var(--brand);color:var(--brand-ink);border-color:var(--brand)}
+.tab small{display:block;font-weight:500;font-size:12px;opacity:.8}
+.why{color:var(--muted);font-size:12px;margin:-6px 2px 10px}
+.vlab{color:var(--muted);font-size:12px;margin:4px 2px 6px;text-transform:uppercase;letter-spacing:.04em}
+.mark{width:100%;margin-top:4px}
 </style>
 </head>
 <body>
 <h1>Коментарі на сьогодні</h1>
 <p class="sub" id="sub">Завантаження...</p>
+<div class="tabs" id="tabs"></div>
 <div id="list"></div>
 <div class="toast" id="toast"></div>
 <script>
@@ -51,49 +59,79 @@ function copySync(text){
   if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(text).catch(function(){})}
   return ok||!!navigator.clipboard;
 }
+var TABS=[{k:"boberek",n:"Boberek",f:"cards.json"},{k:"sivi",n:"Сіві",f:"cards-sivi.json"},{k:"bank",n:"Банківський",f:"cards-bank.json"},{k:"finansist",n:"Фінансист",f:"cards-finansist.json"}];
+var DATA={}, CUR="boberek";
 function setDone(id,card,v){
-  if(v){localStorage.setItem(KEY+id,"1");card.classList.add("done");card.querySelector(".mark").textContent="Готово ✓"}
-  else{localStorage.removeItem(KEY+id);card.classList.remove("done");card.querySelector(".mark").textContent="Позначити готово"}
+  var m=card.querySelector(".mark");
+  if(v){localStorage.setItem(KEY+id,"1");card.classList.add("done");m.textContent="Готово ✓"}
+  else{localStorage.removeItem(KEY+id);card.classList.remove("done");m.textContent="Позначити готово"}
+  tabsRender();
+}
+function variants(c){
+  if(c.variants&&c.variants.length)return c.variants;
+  return [{text:c.comment,why:c.why||""}];
 }
 function card(c,list){
-    var el=document.createElement("div"); el.className="card"; el.dataset.id=c.id;
-    el.innerHTML='<div class="top"><span class="author"></span><span class="when"></span></div><div class="sum"></div><div class="cm"></div>'+
-      '<a class="btn go" rel="noopener">Скопіювати коментар і відкрити пост</a>'+
-      '<div class="row"><button class="btn only" type="button">Лише скопіювати</button><button class="btn mark" type="button">Позначити готово</button></div>';
-    el.querySelector(".author").textContent="@"+c.author;
-    el.querySelector(".when").textContent=c.when||"";
-    el.querySelector(".sum").textContent=c.summary;
-    el.querySelector(".cm").textContent=c.comment;
-    var a=el.querySelector(".go"); a.href=c.url;
-    // звичайне посилання (не window.open): так iOS/Android відкривають застосунок Threads (universal link)
+  var el=document.createElement("div"); el.className="card"; el.dataset.id=c.id;
+  el.innerHTML='<div class="top"><span class="author"></span><span class="when"></span></div><div class="sum"></div><div class="vs"></div><button class="btn mark" type="button">Позначити готово</button>';
+  el.querySelector(".author").textContent="@"+c.author;
+  el.querySelector(".when").textContent=c.when||"";
+  el.querySelector(".sum").textContent=c.summary;
+  var vs=el.querySelector(".vs"), vv=variants(c);
+  vv.forEach(function(v,i){
+    if(vv.length>1){var l=document.createElement("div");l.className="vlab";l.textContent="Варіант "+(i+1);vs.appendChild(l)}
+    var cm=document.createElement("div");cm.className="cm";cm.textContent=v.text;vs.appendChild(cm);
+    if(v.why){var w=document.createElement("div");w.className="why";w.textContent="Чому зайде: "+v.why;vs.appendChild(w)}
+    var a=document.createElement("a");a.className="btn go";a.rel="noopener";a.href=c.url;a.textContent="Скопіювати і відкрити";a.style.marginBottom="14px";
+    // звичайне посилання (не window.open): iOS/Android відкривають застосунок Threads (universal link)
     a.addEventListener("click",function(ev){
       setDone(c.id,el,true);
-      if(copySync(c.comment)&&!navigator.clipboard){toast("Скопійовано, відкриваю пост");return}
+      if(copySync(v.text)&&!navigator.clipboard){toast("Скопійовано, відкриваю пост");return}
       ev.preventDefault(); toast("Скопійовано, відкриваю пост");
       var go=function(){location.href=c.url}, t=setTimeout(go,400);
-      navigator.clipboard.writeText(c.comment).then(function(){clearTimeout(t);go()},function(){});
+      navigator.clipboard.writeText(v.text).then(function(){clearTimeout(t);go()},function(){});
     });
-    el.querySelector(".only").addEventListener("click",function(){toast(copySync(c.comment)?"Скопійовано":"Не вдалося, виділи текст вручну")});
-    el.querySelector(".mark").addEventListener("click",function(){setDone(c.id,el,!el.classList.contains("done"))});
-    list.appendChild(el);
-    if(localStorage.getItem(KEY+c.id))setDone(c.id,el,true);
+    vs.appendChild(a);
+  });
+  el.querySelector(".mark").addEventListener("click",function(){setDone(c.id,el,!el.classList.contains("done"))});
+  list.appendChild(el);
+  if(localStorage.getItem(KEY+c.id)){el.classList.add("done");el.querySelector(".mark").textContent="Готово ✓"}
 }
-function render(data){
-  var list=document.getElementById("list");
-  var batches=data.batches||[{id:"0",time:"",cards:data.cards||[]}];
-  var total=0, left=0;
-  batches.forEach(function(b){b.cards.forEach(function(c){total++; if(!localStorage.getItem(KEY+c.id))left++})});
-  document.getElementById("sub").textContent=data.date+" · "+total+" постів, ще не зроблено "+left+". Фіолетова кнопка: коментар скопійовано, пост відкривається, встав і надішли.";
-  if(!total){list.innerHTML='<p class="empty">Сьогодні карток нема</p>';return}
-  batches.forEach(function(b,i){
-    var h=document.createElement("div"); h.className="bh";
-    h.textContent=(i===0&&batches.length>1?"Нова партія":"Партія")+(b.time?" "+b.time:"")+" · "+b.cards.length;
-    list.appendChild(h);
-    b.cards.forEach(function(c){card(c,list)});
+function days(d){
+  if(!d)return [];
+  if(d.days)return d.days.map(function(x){return {date:x.date,cards:x.cards}});
+  var b=d.batches||[{id:"0",time:"",cards:d.cards||[]}];
+  return b.map(function(x,i){return {date:d.date+(x.time?" "+x.time:""),cards:x.cards}});
+}
+function left(k){var n=0;days(DATA[k]).forEach(function(d){d.cards.forEach(function(c){if(!localStorage.getItem(KEY+c.id))n++})});return n}
+function tabsRender(){
+  var t=document.getElementById("tabs");t.innerHTML="";
+  TABS.forEach(function(x){
+    var b=document.createElement("button");b.type="button";b.className="tab"+(x.k===CUR?" on":"");
+    b.innerHTML=x.n+"<small></small>";b.querySelector("small").textContent=DATA[x.k]?("ще "+left(x.k)):"...";
+    b.addEventListener("click",function(){location.hash=x.k});
+    t.appendChild(b);
   });
 }
-fetch("cards.json?v="+Date.now(),{cache:"no-store"}).then(function(r){return r.json()}).then(render)
-  .catch(function(){document.getElementById("sub").textContent="Не вдалося завантажити cards.json"});
+function render(){
+  var list=document.getElementById("list");list.innerHTML="";
+  tabsRender();
+  var d=DATA[CUR], dd=days(d), total=0;
+  dd.forEach(function(x){total+=x.cards.length});
+  document.getElementById("sub").textContent=d?((d.date||"")+" · "+total+" постів, ще не зроблено "+left(CUR)+". Кнопка: коментар скопійовано, пост відкривається, встав і надішли."):"Завантаження...";
+  if(d&&!total){list.innerHTML='<p class="empty">Карток нема</p>';return}
+  dd.forEach(function(x,i){
+    var h=document.createElement("div");h.className="bh";h.textContent=x.date+" · "+x.cards.length;list.appendChild(h);
+    x.cards.forEach(function(c){card(c,list)});
+  });
+}
+function route(){var k=location.hash.replace("#","");CUR=TABS.some(function(x){return x.k===k})?k:"boberek";render()}
+window.addEventListener("hashchange",route);
+TABS.forEach(function(x){
+  fetch(x.f+"?v="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){DATA[x.k]=j;render()})
+   .catch(function(){DATA[x.k]={date:"",days:[]};render()});
+});
+route();
 </script>
 </body>
 </html>
