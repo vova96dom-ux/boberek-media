@@ -28,7 +28,7 @@ h1{font-size:22px;margin:4px 2px 2px}
 .toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 16px;border-radius:12px;font-size:15px;opacity:0;transition:opacity .2s;pointer-events:none}
 .toast.show{opacity:1}
 .bh{font-size:14px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin:18px 4px 10px}
-.empty{color:var(--muted);text-align:center;padding:40px 0}
+.old{margin-top:22px;border-top:1px dashed var(--line);padding-top:6px}.old summary{cursor:pointer;color:var(--muted);font-weight:700;font-size:14px;padding:10px 4px}.empty{color:var(--muted);text-align:center;padding:40px 0}
 .tabs{position:sticky;top:0;z-index:5;display:flex;gap:6px;overflow-x:auto;background:var(--bg);padding:8px 0 10px;margin:0 -2px 8px}
 .tab{flex:1 0 auto;min-height:54px;padding:0 14px;border-radius:14px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 16px/1.2 inherit;cursor:pointer}
 .tab.on{background:var(--brand);color:var(--brand-ink);border-color:var(--brand)}
@@ -132,11 +132,11 @@ function card(c,list){
 }
 function days(d){
   if(!d)return [];
-  if(d.days)return d.days.map(function(x){return {date:x.date,cards:x.cards}});
+  if(d.days)return d.days.map(function(x){return {date:x.date,cards:x.cards,old:!!x.old}});
   var b=d.batches||[{id:"0",time:"",cards:d.cards||[]}];
-  return b.map(function(x,i){return {date:d.date+(x.time?" "+x.time:""),cards:x.cards}});
+  return b.map(function(x,i){return {date:d.date+(x.time?" "+x.time:""),cards:x.cards,old:!!x.old}});
 }
-function left(k){var n=0;days(DATA[k]).forEach(function(d){d.cards.forEach(function(c){if(!localStorage.getItem(KEY+c.id))n++})});return n}
+function left(k){var n=0;days(DATA[k]).forEach(function(d){if(d.old)return;d.cards.forEach(function(c){if(!localStorage.getItem(KEY+c.id))n++})});return n}
 function tabsRender(){
   var t=document.getElementById("tabs");t.innerHTML="";
   TABS.forEach(function(x){
@@ -149,14 +149,16 @@ function tabsRender(){
 function render(){
   var list=document.getElementById("list");list.innerHTML="";
   tabsRender();
-  var d=DATA[CUR], dd=days(d), total=0;
-  dd.forEach(function(x){total+=x.cards.length});
+  var d=DATA[CUR], all=days(d), dd=all.filter(function(x){return !x.old}), od=all.filter(function(x){return x.old}), total=0, ot=0;
+  dd.forEach(function(x){total+=x.cards.length}); od.forEach(function(x){ot+=x.cards.length});
   document.getElementById("sub").textContent=d?((d.date||"")+" · "+total+" постів, ще не зроблено "+left(CUR)+". Кнопка: коментар скопійовано, пост відкривається, встав і надішли."):"Завантаження...";
-  if(d&&!total){list.innerHTML='<p class="empty">Карток нема</p>';return}
+  if(d&&!total){list.innerHTML='<p class="empty">Нових карток нема</p>'}
   dd.forEach(function(x,i){
     var h=document.createElement("div");h.className="bh";h.textContent=x.date+" · "+x.cards.length;list.appendChild(h);
     x.cards.forEach(function(c){card(c,list)});
   });
+  if(ot){var det=document.createElement("details");det.className="old";var sm=document.createElement("summary");sm.textContent="Раніше · "+ot+" (старі партії, згорнуто)";det.appendChild(sm);list.appendChild(det);
+    od.forEach(function(x){var h=document.createElement("div");h.className="bh";h.textContent=x.date+" · "+x.cards.length;det.appendChild(h);x.cards.forEach(function(c){card(c,det)})});}
 }
 function route(){var k=location.hash.replace("#","");CUR=TABS.some(function(x){return x.k===k})?k:"boberek";render()}
 window.addEventListener("hashchange",route);
