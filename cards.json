@@ -1,169 +1,28 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "batches": [
   {
-   "id": "2026-12-20-2116",
-   "time": "21:16",
+   "id": "2026-12-21-1800",
+   "time": "18:00",
    "cards": [
     {
-     "id": "DhLckH3AEs_",
-     "url": "https://www.threads.com/@bussko.tattoo/post/DhLckH3AEs_",
-     "author": "bussko.tattoo",
-     "summary": "Автор просить описати свій 2026 рік одним словом.",
-     "when": "20.12 18:31",
-     "comment": "ужонд"
+     "id": "DhNNt57jR_c",
+     "url": "https://www.threads.com/@poznan_angielski/post/DhNNt57jR_c",
+     "author": "poznan_angielski",
+     "summary": "Автор питає, чи українці планують життя в Польщі на роки вперед, чи досі відчувають, що все тимчасово.",
+     "when": "21.12 11:00",
+     "comment": "тимчасово вже кілька років. нормальне ліжко купив, а відчуття те саме"
+    },
+    {
+     "id": "DhNryUKCNRq",
+     "url": "https://www.threads.com/@borachukyulia/post/DhNryUKCNRq",
+     "author": "borachukyulia",
+     "summary": "Авторка питає українців у Польщі, чи вже закупились перед святами, бо магазини будуть закриті 4 дні, і який у них чек.",
+     "when": "21.12 15:23",
+     "comment": "закупи в мене завжди закінчуються тим, що в останній день біжу в Żabkę по хліб"
     }
    ],
    "old": false
-  },
-  {
-   "id": "2026-12-20-1258",
-   "time": "12:58",
-   "cards": [
-    {
-     "id": "DhKiFyNiLjd",
-     "url": "https://www.threads.com/@ma_ry.sh/post/DhKiFyNiLjd",
-     "author": "ma_ry.sh",
-     "summary": "кіно вперше за рік, а ви що робите в неділю? (Вроцлав, 32 відповіді)",
-     "when": "20.12 10:01",
-     "comment": "тільки не поспішайте до початку, у Cinema City ще хвилин 20 реклами буде"
-    },
-    {
-     "id": "DhIvn7ckzFo",
-     "url": "https://www.threads.com/@iambulochkaaa/post/DhIvn7ckzFo",
-     "author": "iambulochkaaa",
-     "summary": "Ryanair зняв 260 zł у Варшаві: я сама винна чи авіакомпанія?",
-     "when": "19.12 17:20",
-     "comment": "260 зл за що саме, за сумку біля гейту чи за check-in? від цього залежить вирок"
-    },
-    {
-     "id": "DhF1M-sDTXQ",
-     "url": "https://www.threads.com/@_yuliia_kariera_pl/post/DhF1M-sDTXQ",
-     "author": "_yuliia_kariera_pl",
-     "summary": "ким працювали в Україні і ким у Польщі (офіс-менеджер -> покоївка, змивак, консультант)",
-     "when": "18.12 14:11",
-     "comment": "від інспектора по кадрах через змивак знову до кадрів. коло замкнулось, просто тепер польською"
-    }
-   ],
-   "old": true
-  },
-  {
-   "id": "2026-12-20-1232",
-   "time": "12:32",
-   "cards": [
-    {
-     "id": "DhKp2FRiFl6",
-     "url": "https://www.threads.com/@den.sinotovv/post/DhKp2FRiFl6",
-     "author": "den.sinotovv",
-     "summary": "гумор: три стани українця у Варшаві (шукаю квартиру, живу, пора шукати нову)",
-     "when": "20.12 11:08",
-     "comment": "4. знайшов ідеальну, а właściciel її продає"
-    },
-    {
-     "id": "DhIEDDdjavb",
-     "url": "https://www.threads.com/@ukrainian_in_poland_pl/post/DhIEDDdjavb",
-     "author": "ukrainian_in_poland_pl",
-     "summary": "28 грудня податкові й воєводські управління зачинені; останній день до свят 23-го; які справи лишились?",
-     "when": "19.12 11:00",
-     "comment": "а я якраз на 29-те записаний на відбитки. виходить, пощастило вперше за рік"
-    },
-    {
-     "id": "DhI2uS9pZmx",
-     "url": "https://www.threads.com/@ulianastets/post/DhI2uS9pZmx",
-     "author": "ulianastets",
-     "summary": "репетитори теж вигорають: без лікарняних і відпусток; скільки впізнали себе?",
-     "when": "19.12 18:22",
-     "comment": "3 з 4, хоча я не репетитор. просто сам собі вчу польську і сам на себе за це злюсь"
-    },
-    {
-     "id": "DhKjXaLpbEA",
-     "url": "https://www.threads.com/@talovyria_olya/post/DhKjXaLpbEA",
-     "author": "talovyria_olya",
-     "summary": "подали на CUKR і їдете на свята: статус UKR може злетіти, і карту не видадуть",
-     "when": "20.12 10:12",
-     "comment": "тобто навіть з позитивною децизією краще сидіти в Польщі, поки карту не віддадуть на руки?"
-    },
-    {
-     "id": "DhIEDXmjwGD",
-     "url": "https://www.threads.com/@pani_n_poland/post/DhIEDXmjwGD",
-     "author": "pani_n_poland",
-     "summary": "Варшаво, де найсмачніші сніданки на вихідних?",
-     "when": "19.12 11:00",
-     "comment": "Charlotte на Placu Zbawiciela. тільки в суботу після десятої там уже черга на вулиці"
-    },
-    {
-     "id": "DhJPNt7ETE5",
-     "url": "https://www.threads.com/@iana_therapy/post/DhJPNt7ETE5",
-     "author": "iana_therapy",
-     "summary": "гумор: що відповіла б терапевтка на прохання попрацювати на свята",
-     "when": "19.12 21:56",
-     "comment": "пункт з Lego босоніж пройшов цієї ночі. терапевтка мені тепер не потрібна, потрібен ортопед"
-    }
-   ],
-   "old": true
-  },
-  {
-   "id": "2026-12-20-1110",
-   "time": "11:10",
-   "cards": [
-    {
-     "id": "DhKmWqZAPAF",
-     "url": "https://www.threads.com/@polski_anastazja/post/DhKmWqZAPAF",
-     "author": "polski_anastazja",
-     "summary": "опитування: як польською «похмілля» (kac/kacz/kąs/kas)",
-     "when": "20.12 10:38",
-     "comment": "kac. його я вивчив без жодної картки"
-    },
-    {
-     "id": "DhKs5V_CoBQ",
-     "url": "https://www.threads.com/@serhii_shandaliuk/post/DhKs5V_CoBQ",
-     "author": "serhii_shandaliuk",
-     "summary": "ChatGPT тепер бачить камеру; що б ви йому першим показали?",
-     "when": "20.12 11:35",
-     "comment": "PIT-11 від роботодавця. третій рік дивлюсь на нього і просто киваю"
-    },
-    {
-     "id": "DhJSi-5AGxj",
-     "url": "https://www.threads.com/@luciavronsky/post/DhJSi-5AGxj",
-     "author": "luciavronsky",
-     "summary": "вперше в грудні в Польщі: з 10 грудня весь Вроцлав раптом пішов у магазини й ресторани",
-     "when": "19.12 22:25",
-     "comment": "у Варшаві те саме, з середини грудня в Lidlu черги до кінця залу. в січні всі знову зникнуть до Великодня"
-    },
-    {
-     "id": "DhJABCBCBqB",
-     "url": "https://www.threads.com/@juliia_feliz/post/DhJABCBCBqB",
-     "author": "juliia_feliz",
-     "summary": "рамен у Galerii Młociny (Sakura): Vegan Shoyu топ, Ebi Tonkotsu розчарував",
-     "when": "19.12 19:44",
-     "comment": "Młociny для мене досі просто кінцева метро. Tantanmen там гострий чи нормальний?"
-    },
-    {
-     "id": "DhJNEvbCJnI",
-     "url": "https://www.threads.com/@polski_czas_start/post/DhJNEvbCJnI",
-     "author": "polski_czas_start",
-     "summary": "екзаменаторка B1 про чутки, що на іспиті «валять» за стать; роботи перевіряють двоє + аудит",
-     "when": "19.12 21:38",
-     "comment": "не знав, що нездані роботи ще й аудит перечитує. тоді списати на дискримінацію справді складно"
-    },
-    {
-     "id": "DhIPijNFk7f",
-     "url": "https://www.threads.com/@yuliiamusianovych/post/DhIPijNFk7f",
-     "author": "yuliiamusianovych",
-     "summary": "гумор: причини генерального прибирання (мама, свекруха, покупець з OLX), додайте свої",
-     "when": "19.12 12:40",
-     "comment": "właściciel пише, що в суботу зайде глянути лічильники"
-    },
-    {
-     "id": "DhJUPBLiJ-j",
-     "url": "https://www.threads.com/@helenkaslife/post/DhJUPBLiJ-j",
-     "author": "helenkaslife",
-     "summary": "6 годин писала диплом, 40+ сторінок, це лише ~65%",
-     "when": "19.12 22:40",
-     "comment": "40 сторінок за один день це сильно. бібліографію робиш одразу чи лишила на останню ніч?"
-    }
-   ],
-   "old": true
   }
  ]
 }
