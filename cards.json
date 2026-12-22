@@ -2,6 +2,21 @@
  "date": "2026-12-22",
  "batches": [
   {
+   "id": "2026-12-22-1500",
+   "time": "15:00",
+   "cards": [
+    {
+     "id": "DhN7QS_ArAO",
+     "url": "https://www.threads.com/@nadjadann/post/DhN7QS_ArAO",
+     "author": "nadjadann",
+     "summary": "Авторка шукає онлайн-репетитора саме з розмовної польської",
+     "when": "21.12 17:38",
+     "comment": "о, саме розмовна. читаю вже нормально, а на kasie весь мій словник зводиться до «kartą»"
+    }
+   ],
+   "old": false
+  },
+  {
    "id": "2026-12-22-1200",
    "time": "12:00",
    "cards": [
