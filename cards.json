@@ -2,6 +2,37 @@
  "date": "2026-12-22",
  "batches": [
   {
+   "id": "2026-12-22-2100",
+   "time": "21:00",
+   "cards": [
+    {
+     "id": "DhP_-uilt8t",
+     "url": "https://www.threads.com/@vimalegal.pl/post/DhP_-uilt8t",
+     "author": "vimalegal.pl",
+     "summary": "Питання до українців у Польщі, що було найскладнішим після переїзду.",
+     "when": "22.12 12:58",
+     "comment": "житло. слово kaucja вивчилось дуже швидко"
+    },
+    {
+     "id": "DhQvUDvEb1i",
+     "url": "https://www.threads.com/@alyona.zahorianska/post/DhQvUDvEb1i",
+     "author": "alyona.zahorianska",
+     "summary": "Переїхала до Кракова, тільки почала вчити польську і шукає роботу без мови та нічних змін; за фахом SMM і таргетолог.",
+     "when": "22.12 19:51",
+     "comment": "smm я б не закидав. українським салонам і барберам у Кракові теж треба клієнти, а домовитись з ними можна без польської"
+    },
+    {
+     "id": "DhPvMokCMAL",
+     "url": "https://www.threads.com/@its.solomiia.d/post/DhPvMokCMAL",
+     "author": "its.solomiia.d",
+     "summary": "15.12 донесли документи до карти побиту у Варшаві, а відповіді й оновлення в inPOL досі немає.",
+     "when": "22.12 10:31",
+     "comment": "нормально. тиждень тиші перед святами для ужонду ахах взагалі нічого"
+    }
+   ],
+   "old": false
+  },
+  {
    "id": "2026-12-22-1500",
    "time": "15:00",
    "cards": [
