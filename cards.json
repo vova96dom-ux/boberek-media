@@ -2,6 +2,21 @@
  "date": "2026-12-24",
  "batches": [
   {
+   "id": "2026-12-24-2100",
+   "time": "21:00",
+   "cards": [
+    {
+     "id": "DhUzon5iP-h",
+     "url": "https://www.threads.com/@myshtann/post/DhUzon5iP-h",
+     "author": "myshtann",
+     "summary": "Питає про найуспішніші бізнеси українців у Щецині",
+     "when": "24.12 09:46",
+     "comment": "навмання ставлю на манікюр"
+    }
+   ],
+   "old": false
+  },
+  {
    "id": "2026-12-24-1800",
    "time": "18:00",
    "cards": [
