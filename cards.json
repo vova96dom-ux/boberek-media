@@ -2,6 +2,21 @@
  "date": "2026-12-24",
  "batches": [
   {
+   "id": "2026-12-24-1800",
+   "time": "18:00",
+   "cards": [
+    {
+     "id": "DhUwQjsEUyA",
+     "url": "https://www.threads.com/@oseredokleipzig/post/DhUwQjsEUyA",
+     "author": "oseredokleipzig",
+     "summary": "Осередок у Лейпцигу пропонує дізнатися про символи Святвечора від групи «Мова в кадрі».",
+     "when": "24.12 09:17",
+     "comment": "в орендованій кавалерці дідух програє боротьбу за кут сушарці з білизною"
+    }
+   ],
+   "old": false
+  },
+  {
    "id": "2026-12-24-1525",
    "time": "15:25",
    "cards": [
