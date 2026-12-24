@@ -1,25 +1,33 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "batches": [
   {
-   "id": "2026-12-23-0900",
-   "time": "09:00",
+   "id": "2026-12-24-1525",
+   "time": "15:25",
    "cards": [
     {
-     "id": "DhQ-ieWgOVv",
-     "url": "https://www.threads.com/@nastia.saliuk/post/DhQ-ieWgOVv",
-     "author": "nastia.saliuk",
-     "summary": "Жартівливо радить українцям у Польщі не відкладати закупи, щоб потім не бігати по продукти",
-     "when": "22.12 22:05",
-     "comment": "нічого, на Wigilię буде hot dog з Żabki"
+     "id": "DhS8blgCNWr",
+     "url": "https://www.threads.com/@juliia_feliz/post/DhS8blgCNWr",
+     "author": "juliia_feliz",
+     "summary": "Графік роботи магазинів у Польщі на святкові дні з 24 грудня до 6 січня.",
+     "when": "23.12 16:25",
+     "comment": "ну все, йду перевіряти, чи моя Żabka теж святкує"
     },
     {
-     "id": "DhQ6opuk_IO",
-     "url": "https://www.threads.com/@alexdidkovskij/post/DhQ6opuk_IO",
-     "author": "alexdidkovskij",
-     "summary": "Нагадує, що лист з ужонду може прийти на стару адресу, якщо не повідомити про переїзд",
-     "when": "22.12 21:32",
-     "comment": "переїзд і так нерви, а про лист в urząd згадуєш останнім. краще занести одразу і взяти печатку на копії"
+     "id": "DhTKhvgCNqi",
+     "url": "https://www.threads.com/@i__sonce_ai/post/DhTKhvgCNqi",
+     "author": "i__sonce_ai",
+     "summary": "Автор питає українців у Польщі, що підключати, щоб дивитися нового Гаррі Поттера українською.",
+     "when": "23.12 18:28",
+     "comment": "тільки б не з лектором. спокійний пан монотонно читає і за Гаррі, і за Герміону"
+    },
+    {
+     "id": "DhU33eRCDJ9",
+     "url": "https://www.threads.com/@helenkaslife/post/DhU33eRCDJ9",
+     "author": "helenkaslife",
+     "summary": "Прохання порадити справді хорошу гігієнічну помаду.",
+     "when": "24.12 10:23",
+     "comment": "у мене Carmex, пощипує трохи, зато губи не тріскаються"
     }
    ],
    "old": false
