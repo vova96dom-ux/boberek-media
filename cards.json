@@ -2,6 +2,29 @@
  "date": "2026-12-25",
  "batches": [
   {
+   "id": "2026-12-25-1500",
+   "time": "15:00",
+   "cards": [
+    {
+     "id": "DhV2fsrjcyo",
+     "url": "https://www.threads.com/@edustasya_/post/DhV2fsrjcyo",
+     "author": "edustasya_",
+     "summary": "Авторка чи автор готує урок для учня.",
+     "when": "24.12 19:30",
+     "comment": "урок з ялинкою. учень мабуть аж світиться"
+    },
+    {
+     "id": "DhX7hiXAO0a",
+     "url": "https://www.threads.com/@bussko.tattoo/post/DhX7hiXAO0a",
+     "author": "bussko.tattoo",
+     "summary": "Чи хтось когось знайшов через анкети в Threads і чи дійшло до побачення?",
+     "when": "25.12 14:53",
+     "comment": "щось тихо. або всі зараз на побаченнях, або там досі «привіт, як справи»"
+    }
+   ],
+   "old": false
+  },
+  {
    "id": "2026-12-25-1200",
    "time": "12:00",
    "cards": [
