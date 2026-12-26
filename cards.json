@@ -1,55 +1,17 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "batches": [
   {
-   "id": "2026-12-25-2100",
-   "time": "21:00",
-   "cards": [
-    {
-     "id": "DhXmqEYiBmE",
-     "url": "https://www.threads.com/@seans_ua/post/DhXmqEYiBmE",
-     "author": "seans_ua",
-     "summary": "25 грудня в Польщі йдуть п'ять фільмів українською, частина лише в окремих містах.",
-     "when": "25.12 11:51",
-     "comment": "Скрудж тільки у Вроцлаві. на інші міста пожадібничав"
-    }
-   ],
-   "old": false
-  },
-  {
-   "id": "2026-12-25-1500",
-   "time": "15:00",
-   "cards": [
-    {
-     "id": "DhV2fsrjcyo",
-     "url": "https://www.threads.com/@edustasya_/post/DhV2fsrjcyo",
-     "author": "edustasya_",
-     "summary": "Авторка чи автор готує урок для учня.",
-     "when": "24.12 19:30",
-     "comment": "урок з ялинкою. учень мабуть аж світиться"
-    },
-    {
-     "id": "DhX7hiXAO0a",
-     "url": "https://www.threads.com/@bussko.tattoo/post/DhX7hiXAO0a",
-     "author": "bussko.tattoo",
-     "summary": "Чи хтось когось знайшов через анкети в Threads і чи дійшло до побачення?",
-     "when": "25.12 14:53",
-     "comment": "щось тихо. або всі зараз на побаченнях, або там досі «привіт, як справи»"
-    }
-   ],
-   "old": false
-  },
-  {
-   "id": "2026-12-25-1200",
+   "id": "2026-12-26-1200",
    "time": "12:00",
    "cards": [
     {
-     "id": "DhXYk4xHWXQ",
-     "url": "https://www.threads.com/@tatianaaamartowa/post/DhXYk4xHWXQ",
-     "author": "tatianaaamartowa",
-     "summary": "На Різдво українсько-польська делегація за півтори години буде у Великопольському воєводстві.",
-     "when": "25.12 09:48",
-     "comment": "півтори години вже минули. ну як там Wielkopolska, вистояла?"
+     "id": "DhaFum_jm51",
+     "url": "https://www.threads.com/@talovyria_olya/post/DhaFum_jm51",
+     "author": "talovyria_olya",
+     "summary": "«Евакуацію» для PESEL UKR не можна перевірити онлайн чи в mObywatel, поки не прийдеш в ужонд.",
+     "when": "26.12 11:01",
+     "comment": "тобто сюрприз видають разом з талончиком. зручно"
     }
    ],
    "old": false
