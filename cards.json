@@ -2,6 +2,21 @@
  "date": "2026-12-26",
  "batches": [
   {
+   "id": "2026-12-26-1500",
+   "time": "15:00",
+   "cards": [
+    {
+     "id": "DhY0sw9FxsZ",
+     "url": "https://www.threads.com/@lavrentinka/post/DhY0sw9FxsZ",
+     "author": "lavrentinka",
+     "summary": "Авторка знайшла квартиру напряму від власника і просить порад, як не натрапити на шахраїв.",
+     "when": "25.12 23:12",
+     "comment": "жодної złotówki, поки не побачите квартиру і не підпишете умову. і попросіть номер księgi wieczystej, на ekw.ms.gov.pl видно, хто власник"
+    }
+   ],
+   "old": false
+  },
+  {
    "id": "2026-12-26-1200",
    "time": "12:00",
    "cards": [
