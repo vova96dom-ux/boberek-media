@@ -2,6 +2,29 @@
  "date": "2026-12-26",
  "batches": [
   {
+   "id": "2026-12-26-1800",
+   "time": "18:00",
+   "cards": [
+    {
+     "id": "DhaeLaejcrp",
+     "url": "https://www.threads.com/@victorykazakova/post/DhaeLaejcrp",
+     "author": "victorykazakova",
+     "summary": "Список місць у Польщі для вихідних",
+     "when": "26.12 14:34",
+     "comment": "mechiszyszka бронюю вже за назву, фото можна не показувати"
+    },
+    {
+     "id": "DhayusTAJEh",
+     "url": "https://www.threads.com/@lion.9945461/post/DhayusTAJEh",
+     "author": "lion.9945461",
+     "summary": "Харків'янин під Гданськом пише про великі зміни за останні роки: начебто все нормально, але іноді буває (текст обривається)",
+     "when": "26.12 17:34",
+     "comment": "оце «начебто все нормально» знайоме. мене зазвичай накриває в неділю ввечері"
+    }
+   ],
+   "old": false
+  },
+  {
    "id": "2026-12-26-1500",
    "time": "15:00",
    "cards": [
