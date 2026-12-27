@@ -2,6 +2,21 @@
  "date": "2026-12-27",
  "batches": [
   {
+   "id": "2026-12-27-1200",
+   "time": "12:00",
+   "cards": [
+    {
+     "id": "DhawaJEET6c",
+     "url": "https://www.threads.com/@artem.aleksandrovv/post/DhawaJEET6c",
+     "author": "artem.aleksandrovv",
+     "summary": "Зробив сайт, де видно вільні місця на сеанси в кіно в Польщі, зокрема в Кракові.",
+     "when": "26.12 17:14",
+     "comment": "о, тепер ще з дому видно, що хтось уже сів рівно туди, куди я хотів"
+    }
+   ],
+   "old": false
+  },
+  {
    "id": "2026-12-27-0900",
    "time": "09:00",
    "cards": [
