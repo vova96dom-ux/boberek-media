@@ -2,6 +2,53 @@
  "date": "2026-12-28",
  "batches": [
   {
+   "id": "2026-12-28-1200",
+   "time": "12:00",
+   "cards": [
+    {
+     "id": "DhfWK2qjL4o",
+     "url": "https://www.threads.com/@helenkaslife/post/DhfWK2qjL4o",
+     "author": "helenkaslife",
+     "summary": "Авторка пише, що диплом уже сниться їй у кошмарах.",
+     "when": "28.12 12:00",
+     "comment": "а уві сні він хоч дописаний?"
+    },
+    {
+     "id": "DhfPPwHDsig",
+     "url": "https://www.threads.com/@vincheck.com.ua/post/DhfPPwHDsig",
+     "author": "vincheck.com.ua",
+     "summary": "У Польщі зростає штраф за авто без страховки, а страховий фонд сам звіряє реєстр із полісами.",
+     "when": "28.12 11:00",
+     "comment": "сам звіряє реєстр з полісами, поліція не треба. от би мої документи в ужонді хтось так бадьоро перевіряв"
+    },
+    {
+     "id": "DhfIBvZH73f",
+     "url": "https://www.threads.com/@mmwfplus/post/DhfIBvZH73f",
+     "author": "mmwfplus",
+     "summary": "З 1 січня 2027 у Польщі мінімалка 4950 зл брутто, приблизно 3704 на руку.",
+     "when": "28.12 09:57",
+     "comment": "3704 на руку. у Варшаві перша думка все одно «мінус оренда»"
+    },
+    {
+     "id": "DhdhdaujgVt",
+     "url": "https://www.threads.com/@fotodokarty.online/post/DhdhdaujgVt",
+     "author": "fotodokarty.online",
+     "summary": "У Польщі є законопроєкт про посилення вимог для отримання громадянства.",
+     "when": "27.12 19:01",
+     "comment": "поки це проєкт, відмовляюсь нервувати. мені ще касирку в Żabce з першого разу зрозуміти треба"
+    },
+    {
+     "id": "DheAMCcAIok",
+     "url": "https://www.threads.com/@kat_holiuk/post/DheAMCcAIok",
+     "author": "kat_holiuk",
+     "summary": "Авторка розповідає, що влітку бачила в польському супермаркеті багато надпитих пляшок.",
+     "when": "27.12 23:29",
+     "comment": "спрагу влітку ще розумію. але ставити назад на полицю це вже сильно"
+    }
+   ],
+   "old": false
+  },
+  {
    "id": "2026-12-28-0900",
    "time": "09:00",
    "cards": [
