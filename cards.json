@@ -1,96 +1,33 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "batches": [
   {
-   "id": "2026-12-28-1200",
-   "time": "12:00",
-   "cards": [
-    {
-     "id": "DhfWK2qjL4o",
-     "url": "https://www.threads.com/@helenkaslife/post/DhfWK2qjL4o",
-     "author": "helenkaslife",
-     "summary": "Авторка пише, що диплом уже сниться їй у кошмарах.",
-     "when": "28.12 12:00",
-     "comment": "а уві сні він хоч дописаний?"
-    },
-    {
-     "id": "DhfPPwHDsig",
-     "url": "https://www.threads.com/@vincheck.com.ua/post/DhfPPwHDsig",
-     "author": "vincheck.com.ua",
-     "summary": "У Польщі зростає штраф за авто без страховки, а страховий фонд сам звіряє реєстр із полісами.",
-     "when": "28.12 11:00",
-     "comment": "сам звіряє реєстр з полісами, поліція не треба. от би мої документи в ужонді хтось так бадьоро перевіряв"
-    },
-    {
-     "id": "DhfIBvZH73f",
-     "url": "https://www.threads.com/@mmwfplus/post/DhfIBvZH73f",
-     "author": "mmwfplus",
-     "summary": "З 1 січня 2027 у Польщі мінімалка 4950 зл брутто, приблизно 3704 на руку.",
-     "when": "28.12 09:57",
-     "comment": "3704 на руку. у Варшаві перша думка все одно «мінус оренда»"
-    },
-    {
-     "id": "DhdhdaujgVt",
-     "url": "https://www.threads.com/@fotodokarty.online/post/DhdhdaujgVt",
-     "author": "fotodokarty.online",
-     "summary": "У Польщі є законопроєкт про посилення вимог для отримання громадянства.",
-     "when": "27.12 19:01",
-     "comment": "поки це проєкт, відмовляюсь нервувати. мені ще касирку в Żabce з першого разу зрозуміти треба"
-    },
-    {
-     "id": "DheAMCcAIok",
-     "url": "https://www.threads.com/@kat_holiuk/post/DheAMCcAIok",
-     "author": "kat_holiuk",
-     "summary": "Авторка розповідає, що влітку бачила в польському супермаркеті багато надпитих пляшок.",
-     "when": "27.12 23:29",
-     "comment": "спрагу влітку ще розумію. але ставити назад на полицю це вже сильно"
-    }
-   ],
-   "old": false
-  },
-  {
-   "id": "2026-12-28-0900",
+   "id": "2026-12-29-0900",
    "time": "09:00",
    "cards": [
     {
-     "id": "Dhd0DqGkzFM",
-     "url": "https://www.threads.com/@polska_po_polychkah/post/Dhd0DqGkzFM",
-     "author": "polska_po_polychkah",
-     "summary": "Повторення назв квітів польською.",
-     "when": "27.12 21:43",
-     "comment": "róża, tulipan, а далі в мене все kwiatek"
+     "id": "DhgbEMWDsT9",
+     "url": "https://www.threads.com/@ruslana_pedagog/post/DhgbEMWDsT9",
+     "author": "ruslana_pedagog",
+     "summary": "Учень уперше сам прочитав склади, авторка питає, як вчать дітей читати: іграми чи за букварем.",
+     "when": "28.12 22:03",
+     "comment": "мене по букварю. та мама в мене в голові досі миє раму"
     },
     {
-     "id": "DheCuDoEb6V",
-     "url": "https://www.threads.com/@suchkova7172/post/DheCuDoEb6V",
-     "author": "suchkova7172",
-     "summary": "Те, що працівники польських магазинів не реагують на відкриті до оплати пляшки води, ще не означає, що це офіційно дозволено.",
-     "when": "27.12 23:51",
-     "comment": "я все одно спочатку на касу. не хочу потім пояснювати ochronie, що збираюсь заплатити за порожню пляшку"
+     "id": "DhhcdeivHAO",
+     "url": "https://www.threads.com/@anna_politaieva/post/DhhcdeivHAO",
+     "author": "anna_politaieva",
+     "summary": "Після зміни чи втрати роботи з картою побиту є 15 робочих днів, щоб письмово повідомити воєводу.",
+     "when": "29.12 07:34",
+     "comment": "15 робочих днів здається багато, поки не почнеш чекати якийсь папірець зі старої роботи"
     },
     {
-     "id": "Dhe8dduntVm",
-     "url": "https://www.threads.com/@_.julia.mykolaivna/post/Dhe8dduntVm",
-     "author": "_.julia.mykolaivna",
-     "summary": "Родина з України живе в Сосновці, 10-річна донька на Різдво 25 грудня вдяглась і вивчила колядку, щоб відчути святковий настрій.",
-     "when": "28.12 08:16",
-     "comment": "вдяглась і ще й колядку вивчила, серйозна людина) а яку?"
-    },
-    {
-     "id": "Dhdlbv4JGtW",
-     "url": "https://www.threads.com/@vvolodymyr.boiko/post/Dhdlbv4JGtW",
-     "author": "vvolodymyr.boiko",
-     "summary": "Автор ділиться своїм CV для пошуку роботи в Польщі: це вже приблизно восьма версія, розсилав 5 місяців.",
-     "when": "27.12 19:35",
-     "comment": "8 версія ще тримається в межах пристойного. далі файли зазвичай називаються CV_final_ostateczne_2"
-    },
-    {
-     "id": "DheioRwgPky",
-     "url": "https://www.threads.com/@myroslava.events/post/DheioRwgPky",
-     "author": "myroslava.events",
-     "summary": "Авторка чи автор поста вже 4,5 години стоїть на кордоні Дорогуськ/Ягодин, бо з польського боку не працює система.",
-     "when": "28.12 04:30",
-     "comment": "«невідомо коли відновиться» після 4,5 годин стояння звучить особливо бадьоро"
+     "id": "DhgK9XTjCj4",
+     "url": "https://www.threads.com/@legalna.praca.pl/post/DhgK9XTjCj4",
+     "author": "legalna.praca.pl",
+     "summary": "У 2027 році 1 травня і 25 грудня випадають на суботу, тож за них належать додаткові вихідні, а дату визначає роботодавець.",
+     "when": "28.12 19:42",
+     "comment": "дату призначає роботодавець. ну все, чекаю свій вихідний у якийсь дощовий вівторок"
     }
    ],
    "old": false
