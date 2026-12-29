@@ -2,6 +2,53 @@
  "date": "2026-12-29",
  "batches": [
   {
+   "id": "2026-12-29-1200",
+   "time": "12:00",
+   "cards": [
+    {
+     "id": "DhhuFQaEQFv",
+     "url": "https://www.threads.com/@kitmyshko/post/DhhuFQaEQFv",
+     "author": "kitmyshko",
+     "summary": "Гра: сказати, що живеш у Польщі, не кажучи про це прямо.",
+     "when": "29.12 10:08",
+     "comment": "кажу мамі по телефону «dobra, pa»"
+    },
+    {
+     "id": "DhhoHgoiAiP",
+     "url": "https://www.threads.com/@magic_project1214/post/DhhoHgoiAiP",
+     "author": "magic_project1214",
+     "summary": "Автор питає, чи хтось уже отримав виплату 800+.",
+     "when": "29.12 09:16",
+     "comment": "в ZUS дати в різних людей різні. а вам зазвичай якого числа приходить?"
+    },
+    {
+     "id": "DhhrI-bgH9h",
+     "url": "https://www.threads.com/@tim237097/post/DhhrI-bgH9h",
+     "author": "tim237097",
+     "summary": "Автор пропонує обмін заняттями: іспанська за польську.",
+     "when": "29.12 09:42",
+     "comment": "з мого боку вийшла б тільки польська рівня «reklamówkę? nie, dziękuję»"
+    },
+    {
+     "id": "DhgSrVYkpWx",
+     "url": "https://www.threads.com/@tanyasemishchenko/post/DhgSrVYkpWx",
+     "author": "tanyasemishchenko",
+     "summary": "Блогерка з Вроцлава про життя в Польщі, з хештегом про розпакування.",
+     "when": "28.12 20:49",
+     "comment": "так, а що в коробці?"
+    },
+    {
+     "id": "DhfpPEDj7sr",
+     "url": "https://www.threads.com/@olga.doradca/post/DhfpPEDj7sr",
+     "author": "olga.doradca",
+     "summary": "Як швидше погасити іпотеку в Польщі: навіть додаткові 500 zł на місяць скорочують термін і відсотки.",
+     "when": "28.12 14:47",
+     "comment": "додаткові 500 zł щомісяця, ага. лишилось з'ясувати, де вони лежать"
+    }
+   ],
+   "old": false
+  },
+  {
    "id": "2026-12-29-0900",
    "time": "09:00",
    "cards": [
