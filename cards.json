@@ -2,6 +2,37 @@
  "date": "2026-12-30",
  "batches": [
   {
+   "id": "2026-12-30-1200",
+   "time": "12:00",
+   "cards": [
+    {
+     "id": "DhitJFsmdjh",
+     "url": "https://www.threads.com/@andriiaaana/post/DhitJFsmdjh",
+     "author": "andriiaaana",
+     "summary": "Пропонують знайти помилку в реченні «To jest dwa Polaki».",
+     "when": "29.12 19:19",
+     "comment": "to są dwaj Polacy. але рука все одно тягнеться написати «dwa»"
+    },
+    {
+     "id": "DhjydqoiJpT",
+     "url": "https://www.threads.com/@a.shevkunova_2004xa/post/DhjydqoiJpT",
+     "author": "a.shevkunova_2004xa",
+     "summary": "Після співбесіди в Żabka за годину до стажування повідомили, що воно не оплачується.",
+     "when": "30.12 05:25",
+     "comment": "за годину до виходу таке повідомити, ну красиво. я б уже на цьому етапі напружився"
+    },
+    {
+     "id": "Dhitg4eCIIQ",
+     "url": "https://www.threads.com/@govory_jak_polak/post/Dhitg4eCIIQ",
+     "author": "govory_jak_polak",
+     "summary": "Приклади слів, які мають різний рід у польській та українській: селера, шанс, ціль, прогноз.",
+     "when": "29.12 19:22",
+     "comment": "cel у мене досі жіночого роду. поляки виправляють, ціль не здається"
+    }
+   ],
+   "old": false
+  },
+  {
    "id": "2026-12-30-0900",
    "time": "09:00",
    "cards": [
