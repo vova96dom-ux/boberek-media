@@ -1,103 +1,33 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "batches": [
   {
-   "id": "2026-12-29-1500",
-   "time": "15:00",
-   "cards": [
-    {
-     "id": "DhiM7KQFd7J",
-     "url": "https://www.threads.com/@kostiantyn_shcherban/post/DhiM7KQFd7J",
-     "author": "kostiantyn_shcherban",
-     "summary": "Автор питає українців у Польщі, де вони працюють і скільки тут живуть, сам із 2016-го.",
-     "when": "29.12 14:37",
-     "comment": "Варшава, кілька років. поруч із вашим 2016-м це ще випробувальний термін"
-    },
-    {
-     "id": "DhiNhgIjVkC",
-     "url": "https://www.threads.com/@advo.cat_furman/post/DhiNhgIjVkC",
-     "author": "advo.cat_furman",
-     "summary": "Авторка порівнює, як по-різному реагують на її шлях у юриспруденції: від миття підлоги без знання польського алфавіту у 2022 до нового статусу у 2026.",
-     "when": "29.12 14:43",
-     "comment": "ну так, на «індивідуальний план навчання» всі вже гортають далі. а от підлога і алфавіт - тут я читаю уважно"
-    }
-   ],
-   "old": false
-  },
-  {
-   "id": "2026-12-29-1200",
-   "time": "12:00",
-   "cards": [
-    {
-     "id": "DhhuFQaEQFv",
-     "url": "https://www.threads.com/@kitmyshko/post/DhhuFQaEQFv",
-     "author": "kitmyshko",
-     "summary": "Гра: сказати, що живеш у Польщі, не кажучи про це прямо.",
-     "when": "29.12 10:08",
-     "comment": "кажу мамі по телефону «dobra, pa»"
-    },
-    {
-     "id": "DhhoHgoiAiP",
-     "url": "https://www.threads.com/@magic_project1214/post/DhhoHgoiAiP",
-     "author": "magic_project1214",
-     "summary": "Автор питає, чи хтось уже отримав виплату 800+.",
-     "when": "29.12 09:16",
-     "comment": "в ZUS дати в різних людей різні. а вам зазвичай якого числа приходить?"
-    },
-    {
-     "id": "DhhrI-bgH9h",
-     "url": "https://www.threads.com/@tim237097/post/DhhrI-bgH9h",
-     "author": "tim237097",
-     "summary": "Автор пропонує обмін заняттями: іспанська за польську.",
-     "when": "29.12 09:42",
-     "comment": "з мого боку вийшла б тільки польська рівня «reklamówkę? nie, dziękuję»"
-    },
-    {
-     "id": "DhgSrVYkpWx",
-     "url": "https://www.threads.com/@tanyasemishchenko/post/DhgSrVYkpWx",
-     "author": "tanyasemishchenko",
-     "summary": "Блогерка з Вроцлава про життя в Польщі, з хештегом про розпакування.",
-     "when": "28.12 20:49",
-     "comment": "так, а що в коробці?"
-    },
-    {
-     "id": "DhfpPEDj7sr",
-     "url": "https://www.threads.com/@olga.doradca/post/DhfpPEDj7sr",
-     "author": "olga.doradca",
-     "summary": "Як швидше погасити іпотеку в Польщі: навіть додаткові 500 zł на місяць скорочують термін і відсотки.",
-     "when": "28.12 14:47",
-     "comment": "додаткові 500 zł щомісяця, ага. лишилось з'ясувати, де вони лежать"
-    }
-   ],
-   "old": false
-  },
-  {
-   "id": "2026-12-29-0900",
+   "id": "2026-12-30-0900",
    "time": "09:00",
    "cards": [
     {
-     "id": "DhgbEMWDsT9",
-     "url": "https://www.threads.com/@ruslana_pedagog/post/DhgbEMWDsT9",
-     "author": "ruslana_pedagog",
-     "summary": "Учень уперше сам прочитав склади, авторка питає, як вчать дітей читати: іграми чи за букварем.",
-     "when": "28.12 22:03",
-     "comment": "мене по букварю. та мама в мене в голові досі миє раму"
+     "id": "Dhi-WgtCKmD",
+     "url": "https://www.threads.com/@sidorenko119/post/Dhi-WgtCKmD",
+     "author": "sidorenko119",
+     "summary": "Автор питає, чому в Польщі не падає сніг.",
+     "when": "29.12 21:49",
+     "comment": "чекає на карту побиту"
     },
     {
-     "id": "DhhcdeivHAO",
-     "url": "https://www.threads.com/@anna_politaieva/post/DhhcdeivHAO",
-     "author": "anna_politaieva",
-     "summary": "Після зміни чи втрати роботи з картою побиту є 15 робочих днів, щоб письмово повідомити воєводу.",
-     "when": "29.12 07:34",
-     "comment": "15 робочих днів здається багато, поки не почнеш чекати якийсь папірець зі старої роботи"
+     "id": "DhiNuMipZdS",
+     "url": "https://www.threads.com/@czechly_/post/DhiNuMipZdS",
+     "author": "czechly_",
+     "summary": "Авторка 13 років вчить англійську, а в директі питають, чи можна вивчити чеську до B2 з нуля за 2 місяці.",
+     "when": "29.12 14:44",
+     "comment": "можна. перший місяць б1, другий б2, а на 13 років вперед уже відпочиваєш"
     },
     {
-     "id": "DhgK9XTjCj4",
-     "url": "https://www.threads.com/@legalna.praca.pl/post/DhgK9XTjCj4",
-     "author": "legalna.praca.pl",
-     "summary": "У 2027 році 1 травня і 25 грудня випадають на суботу, тож за них належать додаткові вихідні, а дату визначає роботодавець.",
-     "when": "28.12 19:42",
-     "comment": "дату призначає роботодавець. ну все, чекаю свій вихідний у якийсь дощовий вівторок"
+     "id": "DhiwOwMke6A",
+     "url": "https://www.threads.com/@kucher_karina/post/DhiwOwMke6A",
+     "author": "kucher_karina",
+     "summary": "Питання, чи хтось із тих, хто подався в Щецині в липні, вже отримав карту CUKR.",
+     "when": "29.12 19:46",
+     "comment": "о, теж цікаво, чи з липневих уже хоч хтось тримав її в руках"
     }
    ],
    "old": false
