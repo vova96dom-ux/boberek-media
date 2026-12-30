@@ -2,6 +2,45 @@
  "date": "2026-12-30",
  "batches": [
   {
+   "id": "2026-12-30-1500",
+   "time": "15:00",
+   "cards": [
+    {
+     "id": "DhjlkUfmucD",
+     "url": "https://www.threads.com/@nastya___diary/post/DhjlkUfmucD",
+     "author": "nastya___diary",
+     "summary": "Після переїзду довелося самостійно квасити капусту й робити корейську моркву, бо в магазинах їх не знайти.",
+     "when": "30.12 03:32",
+     "comment": "тільки землякам не кажіть. прийдуть з контейнерами"
+    },
+    {
+     "id": "DhkQCF_iqBT",
+     "url": "https://www.threads.com/@talovyria_olya/post/DhkQCF_iqBT",
+     "author": "talovyria_olya",
+     "summary": "Хлопець злітав за межі ЄС, його пропустили з mObywatel, а через кілька тижнів PESEL UKR злетів.",
+     "when": "30.12 09:43",
+     "comment": "ого, і на кордоні ні слова. а як він дізнався, що статус злетів?"
+    },
+    {
+     "id": "DhkMeu0JPRc",
+     "url": "https://www.threads.com/@dmytro.charushyn/post/DhkMeu0JPRc",
+     "author": "dmytro.charushyn",
+     "summary": "Автор питає, яке головне правило поводження з грошима допомогло фінансово вирости в Польщі.",
+     "when": "30.12 09:12",
+     "comment": "не заходити в Żabkę голодним. зайшов по воду, вийшов з хот-догом"
+    },
+    {
+     "id": "Dhis4MNiA6N",
+     "url": "https://www.threads.com/@mira_yanko/post/Dhis4MNiA6N",
+     "author": "mira_yanko",
+     "summary": "Авторка проходить навчання в школі й питає, чи люблять інші вчитися",
+     "when": "29.12 19:17",
+     "comment": "вчитися люблю. домашку у нас стосунки не склались"
+    }
+   ],
+   "old": false
+  },
+  {
    "id": "2026-12-30-1200",
    "time": "12:00",
    "cards": [
