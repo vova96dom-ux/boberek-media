@@ -2,6 +2,29 @@
  "date": "2026-12-31",
  "batches": [
   {
+   "id": "2026-12-31-1500",
+   "time": "15:00",
+   "cards": [
+    {
+     "id": "Dhk1OUzpEBB",
+     "url": "https://www.threads.com/@bg.consulting.pl/post/Dhk1OUzpEBB",
+     "author": "bg.consulting.pl",
+     "summary": "Переїзд «на два тижні» затягнувся, і автор питає, що б ви сказали собі з 2022 року.",
+     "when": "30.12 15:08",
+     "comment": "розпакуй уже ту валізу"
+    },
+    {
+     "id": "DhnQTKepZRr",
+     "url": "https://www.threads.com/@drozdovska.anna/post/DhnQTKepZRr",
+     "author": "drozdovska.anna",
+     "summary": "Список із 10 закладів Варшави, куди автор хоче повернутися у 2027 році.",
+     "when": "31.12 13:43",
+     "comment": "зберігаю, щоб у 2027 впевнено ходити в ту саму вʼєтнамську біля дому"
+    }
+   ],
+   "old": false
+  },
+  {
    "id": "2026-12-31-1200",
    "time": "12:00",
    "cards": [
