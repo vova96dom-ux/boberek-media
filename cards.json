@@ -2,6 +2,29 @@
  "date": "2026-12-31",
  "batches": [
   {
+   "id": "2026-12-31-1800",
+   "time": "18:00",
+   "cards": [
+    {
+     "id": "DhlbdnJCP91",
+     "url": "https://www.threads.com/@ruslan.diubo/post/DhlbdnJCP91",
+     "author": "ruslan.diubo",
+     "summary": "Автор завершує рік новою професійною кваліфікацією «Клінічний психолог».",
+     "when": "30.12 20:42",
+     "comment": "а в мене головне досягнення під кінець року це куплений горошок на олів'є. вітаю"
+    },
+    {
+     "id": "DhnIOc_CPY3",
+     "url": "https://www.threads.com/@krakow_pl/post/DhnIOc_CPY3",
+     "author": "krakow_pl",
+     "summary": "Після кібератаки на мерію Кракова заяви на довуд, відбитки пальців і видача документів з усіх локацій відбуваються на al. Powstania Warszawskiego 10.",
+     "when": "31.12 12:32",
+     "comment": "всі локації в одну на Powstania Warszawskiego. уявляю це «хто останній?» біля входу"
+    }
+   ],
+   "old": false
+  },
+  {
    "id": "2026-12-31-1500",
    "time": "15:00",
    "cards": [
