@@ -2,6 +2,37 @@
  "date": "2026-12-31",
  "batches": [
   {
+   "id": "2026-12-31-1200",
+   "time": "12:00",
+   "cards": [
+    {
+     "id": "DhnD2EmAHx2",
+     "url": "https://www.threads.com/@bussko.tattoo/post/DhnD2EmAHx2",
+     "author": "bussko.tattoo",
+     "summary": "Жартома питає, що і де треба їсти в новорічну ніч, щоб водилися гроші.",
+     "when": "31.12 11:54",
+     "comment": "червону ікру під банкоматом. але це треба вже мати на ікру"
+    },
+    {
+     "id": "Dhm8Rq4mOpk",
+     "url": "https://www.threads.com/@vasylenko.mykola/post/Dhm8Rq4mOpk",
+     "author": "vasylenko.mykola",
+     "summary": "Знайомі зачинили пса в кімнаті й поїхали в Бедронку, а він там начудив; автор питає про витівки інших.",
+     "when": "31.12 10:48",
+     "comment": "пес вирішив почати ремонт, поки вони стояли в черзі на kasie"
+    },
+    {
+     "id": "Dhmv2k3nsC4",
+     "url": "https://www.threads.com/@diguseva/post/Dhmv2k3nsC4",
+     "author": "diguseva",
+     "summary": "Магазин на Etsy можна не закривати, а змінити дані на нову країну й оформити діяльність у Польщі.",
+     "when": "31.12 08:59",
+     "comment": "о, то хоч не з нуля. набирати відгуки заново було б боляче"
+    }
+   ],
+   "old": false
+  },
+  {
    "id": "2026-12-31-0900",
    "time": "09:00",
    "cards": [
