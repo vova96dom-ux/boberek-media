@@ -2,6 +2,29 @@
  "date": "2027-01-01",
  "batches": [
   {
+   "id": "2027-01-01-1200",
+   "time": "12:00",
+   "cards": [
+    {
+     "id": "DhpblvuiIb_",
+     "url": "https://www.threads.com/@immigranthub.pl/post/DhpblvuiIb_",
+     "author": "immigranthub.pl",
+     "summary": "Щотижневий огляд змін у Польщі: документи, робота, медицина, з питанням, за якими змінами стежать читачі",
+     "when": "01.01 10:00",
+     "comment": "терміни по карті побиту. все інше почекає"
+    },
+    {
+     "id": "DholgIuF3bM",
+     "url": "https://www.threads.com/@vycyber/post/DholgIuF3bM",
+     "author": "vycyber",
+     "summary": "Перекличка українців у Польщі в новорічну ніч: хто де і що пішло не за планом",
+     "when": "01.01 02:08",
+     "comment": "вдома, з олів'є. не за планом пішов тільки сон"
+    }
+   ],
+   "old": false
+  },
+  {
    "id": "2027-01-01-0900",
    "time": "09:00",
    "cards": [
