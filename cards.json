@@ -2,6 +2,45 @@
  "date": "2027-01-01",
  "batches": [
   {
+   "id": "2027-01-01-1500",
+   "time": "15:00",
+   "cards": [
+    {
+     "id": "DhocXZiEYF-",
+     "url": "https://www.threads.com/@__vasylevska_/post/DhocXZiEYF-",
+     "author": "__vasylevska_",
+     "summary": "Хто їде в центр Варшави?",
+     "when": "01.01 00:48",
+     "comment": "тепер уже хіба з центру"
+    },
+    {
+     "id": "DhobYeBpcAk",
+     "url": "https://www.threads.com/@naermora/post/DhobYeBpcAk",
+     "author": "naermora",
+     "summary": "За 4 роки в Польщі людина так і не навчилася не боятися салютів.",
+     "when": "01.01 00:39",
+     "comment": "я досі смикаюсь. особливо від петарди під вікном о третій дня, коли взагалі не чекаєш"
+    },
+    {
+     "id": "Dhn3-WQjicm",
+     "url": "https://www.threads.com/@vsimsvoim.pl/post/Dhn3-WQjicm",
+     "author": "vsimsvoim.pl",
+     "summary": "Як у новорічну ніч ходить транспорт у Варшаві: метро всю ніч, трамваї 13, 14, 27 і 33 не їздять.",
+     "when": "31.12 19:30",
+     "comment": "13 трамвай у новорічну ніч вирішив не ризикувати"
+    },
+    {
+     "id": "DhpsqlLCLTq",
+     "url": "https://www.threads.com/@z.aykkh.a/post/DhpsqlLCLTq",
+     "author": "z.aykkh.a",
+     "summary": "1 січня в Польщі все зачинено, крім Żabka, і є вчорашнє олів'є; що у вас на сніданок?",
+     "when": "01.01 12:29",
+     "comment": "олів'є. в Żabkę тільки по кефір, і то якщо знайду другий шкарпеток"
+    }
+   ],
+   "old": false
+  },
+  {
    "id": "2027-01-01-1200",
    "time": "12:00",
    "cards": [
