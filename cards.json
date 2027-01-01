@@ -1,117 +1,33 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "batches": [
   {
-   "id": "2026-12-31-2100",
-   "time": "21:00",
-   "cards": [
-    {
-     "id": "Dhn210vJT8D",
-     "url": "https://www.threads.com/@luira.taro/post/Dhn210vJT8D",
-     "author": "luira.taro",
-     "summary": "Новорічна гра: остання цифра заряду телефону визначає, яка ви карта",
-     "when": "31.12 19:20",
-     "comment": "4. командую салатами, головна команда «це на потім, не чіпай»"
-    }
-   ],
-   "old": false
-  },
-  {
-   "id": "2026-12-31-1800",
-   "time": "18:00",
-   "cards": [
-    {
-     "id": "DhlbdnJCP91",
-     "url": "https://www.threads.com/@ruslan.diubo/post/DhlbdnJCP91",
-     "author": "ruslan.diubo",
-     "summary": "Автор завершує рік новою професійною кваліфікацією «Клінічний психолог».",
-     "when": "30.12 20:42",
-     "comment": "а в мене головне досягнення під кінець року це куплений горошок на олів'є. вітаю"
-    },
-    {
-     "id": "DhnIOc_CPY3",
-     "url": "https://www.threads.com/@krakow_pl/post/DhnIOc_CPY3",
-     "author": "krakow_pl",
-     "summary": "Після кібератаки на мерію Кракова заяви на довуд, відбитки пальців і видача документів з усіх локацій відбуваються на al. Powstania Warszawskiego 10.",
-     "when": "31.12 12:32",
-     "comment": "всі локації в одну на Powstania Warszawskiego. уявляю це «хто останній?» біля входу"
-    }
-   ],
-   "old": false
-  },
-  {
-   "id": "2026-12-31-1500",
-   "time": "15:00",
-   "cards": [
-    {
-     "id": "Dhk1OUzpEBB",
-     "url": "https://www.threads.com/@bg.consulting.pl/post/Dhk1OUzpEBB",
-     "author": "bg.consulting.pl",
-     "summary": "Переїзд «на два тижні» затягнувся, і автор питає, що б ви сказали собі з 2022 року.",
-     "when": "30.12 15:08",
-     "comment": "розпакуй уже ту валізу"
-    },
-    {
-     "id": "DhnQTKepZRr",
-     "url": "https://www.threads.com/@drozdovska.anna/post/DhnQTKepZRr",
-     "author": "drozdovska.anna",
-     "summary": "Список із 10 закладів Варшави, куди автор хоче повернутися у 2027 році.",
-     "when": "31.12 13:43",
-     "comment": "зберігаю, щоб у 2027 впевнено ходити в ту саму вʼєтнамську біля дому"
-    }
-   ],
-   "old": false
-  },
-  {
-   "id": "2026-12-31-1200",
-   "time": "12:00",
-   "cards": [
-    {
-     "id": "DhnD2EmAHx2",
-     "url": "https://www.threads.com/@bussko.tattoo/post/DhnD2EmAHx2",
-     "author": "bussko.tattoo",
-     "summary": "Жартома питає, що і де треба їсти в новорічну ніч, щоб водилися гроші.",
-     "when": "31.12 11:54",
-     "comment": "червону ікру під банкоматом. але це треба вже мати на ікру"
-    },
-    {
-     "id": "Dhm8Rq4mOpk",
-     "url": "https://www.threads.com/@vasylenko.mykola/post/Dhm8Rq4mOpk",
-     "author": "vasylenko.mykola",
-     "summary": "Знайомі зачинили пса в кімнаті й поїхали в Бедронку, а він там начудив; автор питає про витівки інших.",
-     "when": "31.12 10:48",
-     "comment": "пес вирішив почати ремонт, поки вони стояли в черзі на kasie"
-    },
-    {
-     "id": "Dhmv2k3nsC4",
-     "url": "https://www.threads.com/@diguseva/post/Dhmv2k3nsC4",
-     "author": "diguseva",
-     "summary": "Магазин на Etsy можна не закривати, а змінити дані на нову країну й оформити діяльність у Польщі.",
-     "when": "31.12 08:59",
-     "comment": "о, то хоч не з нуля. набирати відгуки заново було б боляче"
-    }
-   ],
-   "old": false
-  },
-  {
-   "id": "2026-12-31-0900",
+   "id": "2027-01-01-0900",
    "time": "09:00",
    "cards": [
     {
-     "id": "DhlppEZDRtV",
-     "url": "https://www.threads.com/@romik.romik1/post/DhlppEZDRtV",
-     "author": "romik.romik1",
-     "summary": "Підсумки року: співбесіди на ІТ-ринку Польщі, 20 компаній з технічними інтерв'ю, серед них Google, Nvidia, Microsoft.",
-     "when": "30.12 22:46",
-     "comment": "з цих 20 хоч десь співбесіда була польською?"
+     "id": "DhnaMvellsG",
+     "url": "https://www.threads.com/@logistics_newseu/post/DhnaMvellsG",
+     "author": "logistics_newseu",
+     "summary": "З 1 січня 2027 мінімальна зарплата в Польщі зростає з 4806 до 4950 злотих брутто.",
+     "when": "31.12 15:10",
+     "comment": "4950, гарно. а потім очі доходять до слова brutto"
     },
     {
-     "id": "DhkP5aggGTA",
-     "url": "https://www.threads.com/@andrijgl/post/DhkP5aggGTA",
-     "author": "andrijgl",
-     "summary": "Про часту помилку в польській: плутанину між «wiem» і «znam».",
-     "when": "30.12 09:42",
-     "comment": "wiem і znam ще якось. а от umiem досі вставляю навмання"
+     "id": "DhnpXqfAJtq",
+     "url": "https://www.threads.com/@leno4ka_bondarenko/post/DhnpXqfAJtq",
+     "author": "leno4ka_bondarenko",
+     "summary": "Підсумки року: авторка змінила професійний шлях і наважилась почати медичний блог.",
+     "when": "31.12 17:22",
+     "comment": "стільки років виношувати і таки почати. перший пост уже висить чи ще в чернетках?"
+    },
+    {
+     "id": "DhnvdNyil4J",
+     "url": "https://www.threads.com/@taptapsendukraine/post/DhnvdNyil4J",
+     "author": "taptapsendukraine",
+     "summary": "Українці в Польщі можуть за годину до Нового року дізнатися в рідних, як там у 2027.",
+     "when": "31.12 18:15",
+     "comment": "розвідка доповіла: олів'є на місці, можна заходити"
     }
    ],
    "old": false
