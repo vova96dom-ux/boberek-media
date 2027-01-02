@@ -2,6 +2,37 @@
  "date": "2027-01-02",
  "batches": [
   {
+   "id": "2027-01-02-1500",
+   "time": "15:00",
+   "cards": [
+    {
+     "id": "DhsHh9IEazt",
+     "url": "https://www.threads.com/@kitmyshko/post/DhsHh9IEazt",
+     "author": "kitmyshko",
+     "summary": "Новий рік починається зі стоматолога, питають про ваші пріоритети.",
+     "when": "02.01 11:03",
+     "comment": "доїсти олів'є. до стоматолога я ще морально не дійшов"
+    },
+    {
+     "id": "DhsfEBlFmg7",
+     "url": "https://www.threads.com/@anet.bigaeva/post/DhsfEBlFmg7",
+     "author": "anet.bigaeva",
+     "summary": "У Сеймі розглядають законопроєкт: PESEL лише заради Profil Zaufany отримати буде недостатньо.",
+     "when": "02.01 14:28",
+     "comment": "поки тільки перше читання, але хто хотів PESEL саме заради profil zaufany, я б не відкладав"
+    },
+    {
+     "id": "DhshAaigfh2",
+     "url": "https://www.threads.com/@helenkaslife/post/DhshAaigfh2",
+     "author": "helenkaslife",
+     "summary": "Авторка чи автор хоче 500 підписників в інстаграмі й пише про звичайне життя в Польщі без успішного успіху.",
+     "when": "02.01 14:45",
+     "comment": "а які аналогові хоббі? бо в мене поки тільки черга в ужонді"
+    }
+   ],
+   "old": false
+  },
+  {
    "id": "2027-01-02-1200",
    "time": "12:00",
    "cards": [
