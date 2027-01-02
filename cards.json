@@ -2,6 +2,53 @@
  "date": "2027-01-02",
  "batches": [
   {
+   "id": "2027-01-02-1200",
+   "time": "12:00",
+   "cards": [
+    {
+     "id": "Dhr-BuWCCOO",
+     "url": "https://www.threads.com/@porcelaneeye/post/Dhr-BuWCCOO",
+     "author": "porcelaneeye",
+     "summary": "Вперше з 2022 була в Польщі з дитиною, говорила з нею українською, і нічого поганого не сталося, люди допомагали.",
+     "when": "02.01 09:40",
+     "comment": "дочитав до «нічого» і аж видихнув"
+    },
+    {
+     "id": "Dhq8Yblnhdm",
+     "url": "https://www.threads.com/@maria.zamyalaa/post/Dhq8Yblnhdm",
+     "author": "maria.zamyalaa",
+     "summary": "Понад 13 років у Польщі, а маленькі містечка знає завдяки секондам: де вони, коли доставка і коли все по 5 зл.",
+     "when": "02.01 00:06",
+     "comment": "карта містечок по секондах, де по 5 зл і в який день доставка, це вже серйозна краєзнавча база"
+    },
+    {
+     "id": "Dhr4GEijYxF",
+     "url": "https://www.threads.com/@o_viola.music/post/Dhr4GEijYxF",
+     "author": "o_viola.music",
+     "summary": "Спогад про зустрічі у Львові, коли дружина вчилася в Польщі: біля храму священик попросив про допомогу.",
+     "when": "02.01 08:48",
+     "comment": "так, і що священик попросив? на такому місці не обривають"
+    },
+    {
+     "id": "DhsJMTagL1L",
+     "url": "https://www.threads.com/@romankostrzynski.ai/post/DhsJMTagL1L",
+     "author": "romankostrzynski.ai",
+     "summary": "Про нові температурні межі на роботі в Польщі з 11 січня 2027 року.",
+     "when": "02.01 11:17",
+     "comment": "читаю про 35 градусів у цеху, сидячи в светрі. трохи навіть заздрю"
+    },
+    {
+     "id": "DhqqAgRnneY",
+     "url": "https://www.threads.com/@irynadyba/post/DhqqAgRnneY",
+     "author": "irynadyba",
+     "summary": "Поки авторка кришила олів'є, зйомка цього для навчання ШІ окупила його вартість.",
+     "when": "01.01 21:25",
+     "comment": "нарешті комусь заплатили за нарізання кубиками"
+    }
+   ],
+   "old": false
+  },
+  {
    "id": "2027-01-02-0900",
    "time": "09:00",
    "cards": [
